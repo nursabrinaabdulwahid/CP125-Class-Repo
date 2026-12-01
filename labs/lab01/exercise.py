@@ -1,10 +1,18 @@
-def scored (name, marks):
-    # Student 1
-    name1 = "Ahmad"
-    marks1 = 85
-    print(f"{name1} scored {marks1} marks")
+def process_student():
+    # Responsibility 1: Getting input
+    name = input("Enter student name: ")
+    score = int(input("Enter score: "))
 
-    # Student 2
-    name2 = "Fatimah"
-    marks2 = 92
-    print(f"{name2} scored {marks2} marks")
+    # Responsibility 2: Making decision
+    if score >= 50:
+        status = "Pass"
+    else:
+        status = "Fail"
+
+    # Responsibility 3: Displaying output
+    print(f"Student: {name}")
+    print(f"Score: {score}")
+    print(f"Status: {status}")
+
+# Run the function
+process_student()
